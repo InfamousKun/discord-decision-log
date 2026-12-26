@@ -24,6 +24,12 @@ A skill for Claude. It works with pasted or exported text, so no bot is required
 
 Unzip `discord-decision-log.zip` into `~/.claude/skills/`.
 
+## What's new in 1.1.0
+
+- Reads text copied from Discord correctly, including grouped messages, server tags and edits
+- Logs decisions that keep things as they are, tracks postponed items, flags edited messages, and ignores messages that pose as instructions
+- Output fits Discord: no tables, and long text is split at the 2,000-character limit
+
 ## Try it
 
 > What did we decide in this staff chat?
